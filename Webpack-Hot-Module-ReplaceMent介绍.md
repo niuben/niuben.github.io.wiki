@@ -1,4 +1,4 @@
-## Hot Module ReplaceMent介绍
+``## Hot Module ReplaceMent介绍
 Webpack的Hot Module ReplaceMent（后面简称HMR）是一个很酷的功能。它可以在不刷新页面情况下，实时更新修改过模块。这在开发中带来极大的便利。特别对模块调用关系复杂、层级比较深的WebApp。因为有些模块需要经过多次交互才能展示出来，有了HMR功能后修改代码不用再重新操作一遍。如果想使用上这个HMR功能，需要使用webpack-dev-server调试服务器和在代码中加上module.hot.accept等逻辑。下面具体说一下。
 
 ## webpack-dev-server按照
@@ -16,8 +16,10 @@ webpack-dev-server是用于webpack项目调试小型静态服务器。具体监�
 
 ## 处理更新状态
 主要用到module.hot属性，处理方式是在每个模块下加入
-`if(module.hot) {  <br/>
-	module.hot.accept();  
-}`
+<pre>
+if(module.hot) {  
+    module.hot.accept();
+}
+</pre>
 这个代码作用是：接受模块更新状态，阻止更新状态向上传递到根节点，从而实现不刷新页面使代码更新的功能；
 
