@@ -23,3 +23,33 @@ if(module.hot) {
 </pre>
 这个代码作用是：接受模块更新状态，阻止更新状态向上传递到根节点，从而实现不刷新页面使代码更新的功能；
 
+## demo 
+### main.js
+<pre>
+require("./hotA.js");
+</pre>
+
+### hotA.js
+<pre>
+alert("hotA");
+require("./hotB.js");
+</pre>
+
+### hotB.js
+<pre>
+alert("hotB");
+require("./hotA.js");
+</pre>
+
+使用命令`webpack-dev-server --hot`启动服务器，会分别弹出hotA和hotB两个弹出框。  
+当把hotB.js的`alert("hotB")`改成`alert("hotB update")`,整个页面就会重新刷新。  
+**如果hotB.js文件改成：**
+<pre>
+if(module.hot) {
+    module.hot.accept();
+ }
+alert("hotB update");
+require("./hotA.js");
+</pre>
+页面不会刷新，只有hotB文件重新触发一次。从此调试变得更轻松~
+
