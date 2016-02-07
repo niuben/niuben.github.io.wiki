@@ -17,5 +17,14 @@ publicPath和path属性的区别是，publicPath是Url，path只是一个文件�
 
 ## Automatic Refresh 自动刷新
 webpack-der-server可以监听文件变化状态；当文件变化时自动重新编译文件并刷新浏览器。有两种模式选择：
-1. `iframe mode`： 使用iframe加载页面，并控制和刷新页面
-2. `inline mode`： 直接
+1. `iframe mode`： 使用iframe加载页面，并控制和刷新页面；
+2. `inline mode`： 将控制代码加在打包代码中，当代码发生改变页面会刷新；
+### iframe mode
+使用iframe mode不需要额外配置，直接`webpack-dev-server`，访问格式是：`http://<host>:<port>/webpack-dev-server/<path>`
+### inline mode
+使用inline mode则使用`webpack-dev-server --inline`，访问格式是`http://<host>:<port>/<path>`  
+## Hot Module Replacement 热替换
+iframe mode和inline mode都支持Hot Module Replacement功能，使用`webpack-dev-server --hot`启动服务器
+## Proxy 代理  
+可以在webpack.config.js中配置devServer属性，将Proxy代码加在devServer属性中；
+
