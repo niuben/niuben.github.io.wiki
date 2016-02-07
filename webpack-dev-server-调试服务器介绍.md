@@ -16,4 +16,6 @@ webpack-dev-server主要有下面几个功能：
 publicPath和path属性的区别是，publicPath是Url，path只是一个文件路径。publicPath比path适用的范围更广。  
 
 ## Automatic Refresh 自动刷新
-webpack-der-server可以监听文件变化状态；当文件变化时自动重新编译文件并刷新浏览器。
+webpack-der-server可以监听文件变化状态；当文件变化时自动重新编译文件并刷新浏览器。有两种模式选择：
+1. `iframe mode`： 使用iframe加载页面，并控制和刷新页面
+2. `inline mode`： 直接
