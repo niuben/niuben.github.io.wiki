@@ -1,4 +1,4 @@
-## 使用img-loader进行图片压缩。img-loader要和url-loader、file-loader或者raw-loader一起使用才有效果。  
+###  使用img-loader进行图片压缩。img-loader要和url-loader、file-loader或者raw-loader一起使用才有效果。  
 img-loader可以对Gif、Png、Jpg和Svg图片进行压缩，各个图片类型对应组件如下：
 * gifsicle ：压缩Gif图片
 * jpegtran： 压缩Jpg
