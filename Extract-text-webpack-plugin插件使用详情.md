@@ -29,7 +29,7 @@ Extract-text-webpack-plugin插件能从webpack打包文件中提取内容并变�
 <pre>
    module: {
         loaders: [        
-            { test: /\.scss$/, loader: ExtractTextPlugin.extract("style-loader", "css-loader!sass-loader", {publicPath: "./"})},
+           { test: /\.scss$/, loader: ExtractTextPlugin.extract("style-loader", "css-loader!sass-loader", {publicPath: "./"})},
             { test: /\.scss/, loader: "style-loader!css-loader!sass-loader"},
         ]
     }
