@@ -44,7 +44,19 @@ flex子元素属性：order、flex-grow、flex-shrink、flex-basis、flex、 ali
 ### CSS3知识点
 #### 新增选择器
 #####伪类：
-子元素:nth-child :target :
+选择器：element>element element+element 
+子元素：:first-of-type :only-of-type :last-of-type :only-child :nth-child :nth-child(n) :nth-last-child(n) :nth-of-type(n) :nth-of-last-type(n) :first-child :last-child :empty
+超链接：:link :hover :active :visited :focus :target
+表单：:enabled :disabled :checked
+属性：[attribute][attribute^=value] [attribute$=value] [attribute*=value]
+文字：:first-letter :first-line
+其他： :root :not
+
+
+
+
+
+
 
 
 
