@@ -31,5 +31,20 @@ fixed也会将元素彻底脱离文档里，和absolute属性区别是它是以�
 static表示没有定位；
 ##### 列
 column列属性：column-gap、column-fill、column-count、column-width、column-rule、column-span
+##### flex弹性布局
+flex属性：display：flex、flex-direction、flex-wrap、flex-flow、justify-content、align-item、align-content
+flex子元素属性：order、flex-grow、flex-shrink、flex-basis、flex、 align-self
 
-####
+####雪碧图
+将很多小图合在一张大图上，然后通过background-position定位图片位置；
+
+####滑动图
+主要可以实现背景图片对宽度大小自适应；原理是左边或者右边有很长一个背景图片，然后用右边或者左边的图片想拼接；
+
+### CSS3知识点
+#### 新增选择器
+#####伪类：
+子元素:nth-child :target :
+
+
+
